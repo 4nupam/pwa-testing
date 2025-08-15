@@ -86,7 +86,7 @@ const Cart = () => {
         ))}
       </div>
 
-      <div className="mt-6 flex justify-between items-center">
+      <div className="mt-6 flex justify-between items-center mb-8">
         <h3 className="text-xl font-semibold">Total: ₹{totalAmount}</h3>
         <button
           onClick={() => setShowPopUp(true)}
